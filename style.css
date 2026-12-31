@@ -1,0 +1,50 @@
+/* STITCH & STYLE — Custom Stylesheet */
+:root {
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+body {
+    font-family: var(--font-sans);
+}
+
+.font-serif {
+    font-family: var(--font-serif);
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0B1120;
+}
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #f59e0b;
+}
+
+/* Toast active state */
+#toast.show {
+    opacity: 1;
+    transform: translate(-50%, -10px);
+}
+
+/* Added professional interaction details */
+.faq-item {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 17px 20px;
+    color: #e2e8f0;
+}
+.faq-item summary { cursor: pointer; font-weight: 600; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; float: right; color: #fbbf24; font-size: 20px; line-height: 1; }
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { color: #94a3b8; font-size: 14px; line-height: 1.7; padding-top: 12px; }
+.service-card { transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.service-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(0,0,0,.22); }
